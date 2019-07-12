@@ -1,5 +1,11 @@
+## Sites Used:
 https://docs.aws.amazon.com/freertos/latest/userguide/ble-demo.html
+https://aws.amazon.com/console/
 
+## AWS IoT Core Info:
 AWS IoT REST API endpoint: arn:aws:iot:us-west-2:241721923360:thing/6ixthSenseCamera_with_ArduinoMkrWifi1010
 
+## AWS Cognito Info:
+Pool Name: UserPool1
 Pool Id: us-west-2_msqwAg8CV
+Pool ARN: arn:aws:cognito-idp:us-west-2:241721923360:userpool/us-west-2_msqwAg8CV
