@@ -10,3 +10,7 @@
 * Pool Id: us-west-2_msqwAg8CV
 * Pool ARN: arn:aws:cognito-idp:us-west-2:241721923360:userpool/us-west-2_msqwAg8CV
 * App Client Id: 6ixthSense_AppClient1
+
+## AWS IAM Management Console Info:
+* Authenticated Identity Role Name: Cognito_6ixthSense_IdentityPool1Auth_Role
+* Unauthenticated Identity Role Name: Cognito_6ixthSense_IdentityPool1Unauth_Role
