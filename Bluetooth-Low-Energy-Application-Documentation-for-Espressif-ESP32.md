@@ -15,3 +15,4 @@
 ## AWS IAM Management Console Info:
 * Authenticated Role Name: Cognito_6ixthSense_IdentityPool2Auth_Role
 * Unauthenticated Role Name: Cognito_6ixthSense_IdentityPool2Unauth_Role
+* Identity Pool Id: us-west-2:804250eb-31bb-400b-8b71-427e11a6f7e8
