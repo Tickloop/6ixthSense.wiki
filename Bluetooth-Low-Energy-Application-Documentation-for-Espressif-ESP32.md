@@ -5,3 +5,13 @@
 
 ## AWS IoT Core Info:
 * AWS IoT REST API endpoint: arn:aws:iot:us-west-2:241721923360:thing/6ixthSenseCamera_with_ArduinoMkrWifi1010
+
+## AWS Cognito Info:
+* Pool Name: UserPool2
+* Pool Id: us-west-2_s2OJW7q5Y
+* Pool ARN: arn:aws:cognito-idp:us-west-2:241721923360:userpool/us-west-2_s2OJW7q5Y
+* App Client Id: AppClient2
+
+## AWS IAM Management Console Info:
+* Authenticated Role Name: Cognito_6ixthSense_IdentityPool2Auth_Role
+* Unauthenticated Role Name: Cognito_6ixthSense_IdentityPool2Unauth_Role
