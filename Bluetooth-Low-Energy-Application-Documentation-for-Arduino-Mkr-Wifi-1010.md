@@ -1,3 +1,4 @@
+# IoT Thing: 6ixthSenseCamera_with_ArduinoMkrWifi1010
 ## Sites Used:
 * https://docs.aws.amazon.com/freertos/latest/userguide/ble-demo.html
 * https://aws.amazon.com/console/
@@ -15,3 +16,4 @@
 * Authenticated Identity Role Name: Cognito_6ixthSense_IdentityPool1Auth_Role
 * Unauthenticated Identity Role Name: Cognito_6ixthSense_IdentityPool1Unauth_Role
 * Identity Pool Id: us-west-2:53a748cd-29e8-4c11-9edd-934949123caf
+
