@@ -1,6 +1,6 @@
 # React Native vs. Native 
 -- Table and Resources compiled by Keming He <br/>
-Decision of which mobile development platform to use -- to be discussed at meeting on Thursday, 10/10/19 <br/>
+Decision of which mobile development platform to use -- to be discussed at meeting on Thursday, 10/10/19. <br/>
 
 ***
 
