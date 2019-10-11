@@ -1,6 +1,11 @@
 # React Native vs. Native 
 -- Table and Resources compiled by Keming He <br/>
-Decision of which mobile development platform to use -- to be discussed at meeting on Thursday, 10/10/19. <br/>
+<br/>
+Things to consider when choosing platform:
+* Fancy/Well-designed UI is low priority for our MVP.
+* AWS requires internet connection, while core ML (iOS) and Firebase ML kit (Android and iOS) can detect objects offline.<br/>
+Core ML: https://developer.apple.com/documentation/coreml <br/>
+Firebase ML Kit: https://firebase.google.com/docs/ml-kit/android/detect-objects<br/>
 
 ***
 
