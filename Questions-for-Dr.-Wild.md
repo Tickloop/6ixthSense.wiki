@@ -1,0 +1,1 @@
+1) Do the visually impaired use their phones a lot?
